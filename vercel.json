@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://fotapi.nexusmm.xyz/$1"
+      "destination": "https://onyx-api.comtv.workers.dev/$1"
     }
   ]
 }
